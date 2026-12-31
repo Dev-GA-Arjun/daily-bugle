@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "title": "The Daily Bugle",
+  "edition": 1,
+  "readingTime": 12,
+  "sections": [
+    {
+      "id": "important-stories",
+      "title": "Important Stories",
+      "articles": []
+    },
+    {
+      "id": "worth-exploring",
+      "title": "Worth Exploring",
+      "articles": []
+    },
+    {
+      "id": "things-you-can-do",
+      "title": "Things You Can Do",
+      "articles": []
+    }
+  ]
+}
