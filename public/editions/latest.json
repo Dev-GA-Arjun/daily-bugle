@@ -1,23 +1,18 @@
 {
   "date": "2026-12-31",
   "title": "The Daily Bugle",
-  "edition": 1,
-  "readingTime": 12,
   "sections": [
     {
-      "id": "important-stories",
-      "title": "Important Stories",
-      "articles": []
-    },
-    {
-      "id": "worth-exploring",
-      "title": "Worth Exploring",
-      "articles": []
-    },
-    {
-      "id": "things-you-can-do",
-      "title": "Things You Can Do",
-      "articles": []
+      "category": "AI",
+      "articles": [
+        {
+          "id": "ai-001",
+          "headline": "Example headline",
+          "summary": "A short explanation of the development.",
+          "source": "Source name",
+          "sourceUrl": "https://example.com/article"
+        }
+      ]
     }
   ]
 }
