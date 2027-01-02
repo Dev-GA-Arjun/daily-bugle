@@ -1,30 +1,44 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "title": "The Daily Bugle",
   "sections": [
     {
       "category": "Important Stories",
       "articles": [
         {
-          "id": "nuxt-4-7-release-2026-12-31",
-          "headline": "Nuxt 4.7 Ships with Experimental Nitro v3, WebMCP, and Three Security Fixes",
-          "summary": "Nuxt 4.7 adds opt-in experimental Nitro v3 support, experimental WebMCP tools for in-browser AI agents, Standard Schema runtimeConfig validation, and a revamped dev error overlay. It requires Vue ^3.5.46, cuts server output size from 2.17 MB to 1.23 MB in benchmarks, and patches three security advisories, including a wildcard cache-rule leak of _payload.json across users.",
-          "source": "InfoQ",
-          "sourceUrl": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/"
+          "id": "india-ccs-west-asia-escalation-2027-01-02",
+          "headline": "PM Modi Calls for Restraint and Convenes CCS as West Asia Conflict Escalates",
+          "summary": "Following fresh joint US-Israeli strikes on Iran on January 1 and retaliatory Iranian missile and drone attacks across the region, Prime Minister Narendra Modi called for restraint on January 2 and scheduled a Cabinet Committee on Security meeting to assess energy security, trade, and citizen safety risks. Indian embassies in Tehran and Tel Aviv issued fresh advisories urging Indian nationals to avoid unnecessary travel and monitor emergency helplines; Israeli airspace was reported closed.",
+          "source": "The New Indian Express",
+          "sourceUrl": "https://www.newindianexpress.com/india/2027/Jan/02/deeply-concerned-pm-modi-calls-for-restraint-as-west-asia-conflict-escalates-ccs-to-review-fallout"
         },
         {
-          "id": "symantec-mooncrack-disclosure-2026-12-31",
-          "headline": "Symantec Discloses Mooncrack Playbook Targeting LiteLLM Gateways and MCP Servers",
-          "summary": "Disclosed in a Symantec threat report covered on December 31, 2026, the Mooncrack campaign probed an internet-facing AI honeypot with SSRF, MCP tool-injection, and SQL-injection attempts against LiteLLM gateways and MCP servers. All confirmed telemetry came from a single honeypot observed in October 2026 where zero payloads executed and no credentials left the environment, so live production breaches remain unverified.",
-          "source": "InfoQ",
-          "sourceUrl": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/"
+          "id": "uae-airspace-dubai-flights-2027-01-02",
+          "headline": "UAE Partially Closes Airspace After Iran Strikes; Dubai Flights Diverted",
+          "summary": "The United Arab Emirates partially closed its airspace on January 2 amid renewed US-Israeli strikes on Iran and retaliatory attacks, forcing incoming Dubai International Airport flights to circle or divert while Dubai authorities reported one death and two injuries from interception debris. Emirates temporarily suspended check-in before resuming departures, and Etihad and Saudia cancelled some services; IATA had already warned in December that global airline profits could fall by more than a third in 2027 due to surging fuel costs.",
+          "source": "Business Standard",
+          "sourceUrl": "https://www.business-standard.com/world-news/uae-partially-closes-airspace-after-iran-strikes-dubai-flights-diverted-127010200322_1.html"
         },
         {
-          "id": "india-rbi-financial-rules-2027-01-01",
-          "headline": "India's New Banking Consent, SMS Alert, Recovery, and Fraud Liability Rules Take Effect",
-          "summary": "Starting January 1, 2027, RBI-regulated banks must collect separate explicit consent per product with 'No' selected by default, stop charging for optional SMS alerts on electronic transactions of Rs 500 or less, and compensate borrowers Rs 250 per hour if financed phones are wrongfully restricted during recovery. A revised customer liability framework also proposes digital fraud compensation of 85% of net loss or up to Rs 25,000 for qualifying losses not exceeding Rs 50,000, while an official notification on the reported FAST-DS extension to January 31, 2027 remains awaited.",
-          "source": "The Times of India",
-          "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/5-new-financial-rules-from-january-1-2027-banks-may-stop-sms-alerts-for-transactions-of-rs-500-and-below-eligible-digital-fraud-victims-could-get-compensation-up-to-rs-25000-and-rbis-stricter-rules-will-govern-mis-selling-and-loan-recovery-agents/articleshow/137203240.cms"
+          "id": "microsoft-mai-cyber-2-flash-2027-01-02",
+          "headline": "Microsoft Rolls Out MAI Cyber 2 Flash for Lower-Cost Agentic Vulnerability Discovery",
+          "summary": "Microsoft announced that MAI Cyber 2 Flash is now available in MDASH preview across Japan East, France Central, and West US, targeting Microsoft Perception in Q1 2027. In internal MDASH evaluations, Microsoft reports an 85.14% vulnerability discovery success rate versus 90.70% for GPT-6 Cyber at roughly 11% of model inference cost, though those benchmark figures are self-reported by Microsoft rather than independently verified.",
+          "source": "Microsoft Security Blog",
+          "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+        },
+        {
+          "id": "rbi-varnished-100-notes-2027-01-01",
+          "headline": "RBI Announces Varnished Rs 100 Banknotes and Security Upgrades for Rs 10 and Rs 20 Notes",
+          "summary": "The Reserve Bank of India announced on January 1 that it will introduce Rs 100 banknotes coated with a transparent over-print varnish for greater durability, alongside Rs 10 and Rs 20 notes featuring a clearer Mahatma Gandhi watermark, three-coloured UV fluorescent fibres, and slightly thicker paper. All previously issued notes in these denominations remain legal tender, and the RBI has not yet announced a circulation timeline.",
+          "source": "Livemint",
+          "sourceUrl": "https://www.livemint.com/money/new-rs-100-notes-to-have-glossy-finish-rs-10-and-rs-20-get-security-upgrades-heres-what-changes-11798821261672.html"
+        },
+        {
+          "id": "gurez-avalanche-rescue-2027-01-02",
+          "headline": "Army and IAF Intensify Gurez Valley Avalanche Evacuations as Toll Reaches 72",
+          "summary": "The Indian Army, Indian Air Force, NDRF, and Border Roads Organisation expanded rescue and relief operations in Jammu and Kashmir's avalanche-hit Gurez Valley on January 2 using Chinook, ALH, Mi-171V, and fixed-wing aircraft. Officials reported 72 deaths across affected villages—including 47 in Gund Gul Sheikh—with 10 people still missing, 1,160 evacuated by the IAF, and 11,100 kg of relief material delivered so far.",
+          "source": "The New Indian Express",
+          "sourceUrl": "https://www.newindianexpress.com/india/2027/Jan/02/army-intensifies-relief-operations-in-jks-avalanche-hit-gurez-valley-iaf-continues-evacuation-sorties"
         }
       ]
     },
@@ -32,11 +46,11 @@
       "category": "Worth Exploring",
       "articles": [
         {
-          "id": "nasa-earth-observatory-2027-and-still-counting",
-          "headline": "NASA Earth Observatory Marks 2027 Climate and Satellite Observation Milestones",
-          "summary": "In its January 1, 2027 Image of the Day, NASA Earth Observatory highlights major milestones this year, including 25 years of the Aqua satellite, 55 years since Landsat 1 launched, and 40 years of the Montreal Protocol. It also notes that 2027 marks 30 years since the very strong 1997-98 El Niño was first tracked by satellite altimeters, giving scientists a continuous sea surface height record to compare with the strong-to-very-strong El Niño continuing as 2027 begins.",
-          "source": "NASA Science",
-          "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+          "id": "kuno-five-cheetah-cubs-2027-01-02",
+          "headline": "Five Cheetah Cubs Born at Kuno National Park, Raising India's Population to 68",
+          "summary": "Female cheetah Veera gave birth to five cubs at Madhya Pradesh's Kuno National Park, bringing India's total cheetah population to 68, including 49 born in India, according to park director Uttam Kumar Sharma. Park teams are using cameras, drones, satellite collars, and minimal-interference protocols to track the newborns, noting that survival during the first few weeks remains critical.",
+          "source": "The Indian Express",
+          "sourceUrl": "https://indianexpress.com/article/india/five-cubs-born-at-mps-kuno-national-park-countrys-cheetah-population-rises-to-68-11030057/"
         }
       ]
     },
